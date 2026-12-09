@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_readings
+    columns:
+      - name: reading_id
+        data_tests:
+          - unique
+          - not_null
+      - name: city
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['toronto', 'new_york', 'mumbai']
+      - name: us_aqi
+        data_tests:
+          - not_null

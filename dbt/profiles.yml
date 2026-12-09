@@ -1,0 +1,12 @@
+air_monitor:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: airmonitor
+      password: "{{ env_var('POSTGRES_PASSWORD', 'localdev') }}"
+      dbname: airmonitor
+      schema: analytics
+      threads: 2

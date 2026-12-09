@@ -1,0 +1,618 @@
+[0m18:11:09.218417 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76e24c0fd010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76e24e14f390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76e24a8d7ed0>]}
+
+
+============================== 18:11:09.221973 | 64101eed-d389-4ecc-9c5c-bc9d2dd6c16e ==============================
+[0m18:11:09.221973 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:11:09.222896 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'log_format': 'default', 'indirect_selection': 'eager', 'version_check': 'True', 'no_print': 'None', 'use_colors': 'True', 'partial_parse': 'True', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'printer_width': '80', 'write_json': 'True', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'hints_enabled': 'True', 'maximum_seed_size_mib': '1', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug --profiles-dir .', 'debug': 'False', 'empty': 'None', 'profiles_dir': '.', 'log_path': '/workspaces/city-air-monitor/dbt/logs', 'use_experimental_parser': 'False', 'fail_fast': 'False'}
+[0m18:11:09.223589 [debug] [MainThread]: Tracking: tracking
+[0m18:11:09.263012 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m18:11:09.263611 [info ] [MainThread]: python version: 3.14.2
+[0m18:11:09.264130 [info ] [MainThread]: python path: /usr/local/python/3.14.2/bin/python3
+[0m18:11:09.264603 [info ] [MainThread]: os info: Linux-6.8.0-1070-azure-x86_64-with-glibc2.39
+[0m18:11:09.325296 [info ] [MainThread]: Using profiles dir at .
+[0m18:11:09.325946 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m18:11:09.326428 [info ] [MainThread]: Using dbt_project.yml file at /workspaces/city-air-monitor/dbt/dbt_project.yml
+[0m18:11:09.327128 [info ] [MainThread]: adapter type: postgres
+[0m18:11:09.327596 [info ] [MainThread]: adapter version: 1.11.0
+[0m18:11:09.469737 [info ] [MainThread]: Configuration:
+[0m18:11:09.470452 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:11:09.471145 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m18:11:09.471958 [info ] [MainThread]: Required dependencies:
+[0m18:11:09.472596 [debug] [MainThread]: Executing "git --help"
+[0m18:11:09.475600 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m18:11:09.476122 [debug] [MainThread]: STDERR: "b''"
+[0m18:11:09.476598 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:11:09.477129 [info ] [MainThread]: Connection:
+[0m18:11:09.477689 [info ] [MainThread]:   host: localhost
+[0m18:11:09.478169 [info ] [MainThread]:   port: 5432
+[0m18:11:09.478716 [info ] [MainThread]:   user: airmonitor
+[0m18:11:09.479267 [info ] [MainThread]:   database: airmonitor
+[0m18:11:09.479822 [info ] [MainThread]:   schema: analytics
+[0m18:11:09.480317 [info ] [MainThread]:   connect_timeout: 10
+[0m18:11:09.480928 [info ] [MainThread]:   role: None
+[0m18:11:09.481553 [info ] [MainThread]:   search_path: None
+[0m18:11:09.482247 [info ] [MainThread]:   keepalives_idle: 0
+[0m18:11:09.482870 [info ] [MainThread]:   sslmode: None
+[0m18:11:09.483432 [info ] [MainThread]:   sslcert: None
+[0m18:11:09.484099 [info ] [MainThread]:   sslkey: None
+[0m18:11:09.484769 [info ] [MainThread]:   sslrootcert: None
+[0m18:11:09.485439 [info ] [MainThread]:   application_name: dbt
+[0m18:11:09.486065 [info ] [MainThread]:   autocommit: False
+[0m18:11:09.486551 [info ] [MainThread]:   retries: 1
+[0m18:11:09.487262 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m18:11:09.623107 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m18:11:09.974983 [debug] [MainThread]: Using postgres connection "debug"
+[0m18:11:09.975537 [debug] [MainThread]: On debug: select 1 as id
+[0m18:11:09.975997 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:11:09.987648 [debug] [MainThread]: SQL status: SELECT 1 in 0.012 seconds
+[0m18:11:09.988706 [debug] [MainThread]: On debug: Close
+[0m18:11:09.989172 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m18:11:09.989820 [info ] [MainThread]: [32mAll checks passed![0m
+[0m18:11:09.991583 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.8771641, "process_in_blocks": "2528", "process_kernel_time": 0.345582, "process_mem_max_rss": "153188", "process_out_blocks": "24", "process_user_time": 3.333323}
+[0m18:11:09.992379 [debug] [MainThread]: Command `dbt debug` succeeded at 18:11:09.992241 after 0.88 seconds
+[0m18:11:09.993122 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:11:09.993572 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76e24a7fe2c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76e2499f1490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76e24998b350>]}
+[0m18:11:09.994164 [debug] [MainThread]: Flushing usage events
+[0m18:11:10.095347 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:14:18.376707 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928d5ad010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928f4af390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928bb37d90>]}
+
+
+============================== 18:14:18.380538 | 6e49296d-f7b3-4356-bd05-fd3d042a174f ==============================
+[0m18:14:18.380538 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:14:18.381361 [debug] [MainThread]: running dbt with arguments {'hints_enabled': 'True', 'empty': 'False', 'static_parser': 'True', 'profiles_dir': '.', 'log_path': '/workspaces/city-air-monitor/dbt/logs', 'invocation_command': 'dbt run --profiles-dir .', 'log_format': 'default', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'maximum_seed_size_mib': '1', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'quiet': 'False', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'version_check': 'True', 'use_colors': 'True', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'write_json': 'True', 'log_cache_events': 'False', 'no_print': 'None'}
+[0m18:14:18.381881 [debug] [MainThread]: Tracking: tracking
+[0m18:14:18.640197 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6e49296d-f7b3-4356-bd05-fd3d042a174f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928af31480>]}
+[0m18:14:18.719620 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6e49296d-f7b3-4356-bd05-fd3d042a174f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928af7f680>]}
+[0m18:14:18.720848 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m18:14:18.950207 [debug] [MainThread]: checksum: 73448bee2f19f367458e4f7c763633ab5b5a879d4115603ad4fa83d460edd6b1, vars: {}, profile: air_monitor, target: dev, version: 1.13.0b1
+[0m18:14:18.951449 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m18:14:18.954825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '6e49296d-f7b3-4356-bd05-fd3d042a174f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928a798450>]}
+[0m18:14:20.903512 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.air_monitor.marts
+[0m18:14:20.908130 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6e49296d-f7b3-4356-bd05-fd3d042a174f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928bbdeb70>]}
+[0m18:14:21.078283 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/city-air-monitor/dbt/target/manifest.json
+[0m18:14:21.083095 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/city-air-monitor/dbt/target/semantic_manifest.json
+[0m18:14:21.103817 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/city-air-monitor/dbt/target/osi_document.json
+[0m18:14:21.116372 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6e49296d-f7b3-4356-bd05-fd3d042a174f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f92884143d0>]}
+[0m18:14:21.117353 [info ] [MainThread]: Found 1 model, 5 data tests, 1 source, 480 macros
+[0m18:14:21.118107 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6e49296d-f7b3-4356-bd05-fd3d042a174f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9289722680>]}
+[0m18:14:21.121117 [info ] [MainThread]: 
+[0m18:14:21.121719 [info ] [MainThread]: Concurrency: 2 threads (target='dev')
+[0m18:14:21.122215 [info ] [MainThread]: 
+[0m18:14:21.122950 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m18:14:21.124175 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airmonitor'
+[0m18:14:21.210206 [debug] [ThreadPool]: Using postgres connection "list_airmonitor"
+[0m18:14:21.211058 [debug] [ThreadPool]: On list_airmonitor: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "connection_name": "list_airmonitor"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m18:14:21.211793 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:14:21.239992 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.028 seconds
+[0m18:14:21.241731 [debug] [ThreadPool]: On list_airmonitor: Close
+[0m18:14:21.244124 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_airmonitor, now create_airmonitor_analytics)
+[0m18:14:21.245040 [debug] [ThreadPool]: Creating schema "database: "airmonitor"
+schema: "analytics"
+"
+[0m18:14:21.250509 [debug] [ThreadPool]: Using postgres connection "create_airmonitor_analytics"
+[0m18:14:21.251015 [debug] [ThreadPool]: On create_airmonitor_analytics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "connection_name": "create_airmonitor_analytics"} */
+create schema if not exists "analytics"
+[0m18:14:21.251747 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:14:21.261762 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.010 seconds
+[0m18:14:21.262910 [debug] [ThreadPool]: On create_airmonitor_analytics: COMMIT
+[0m18:14:21.263376 [debug] [ThreadPool]: Using postgres connection "create_airmonitor_analytics"
+[0m18:14:21.263805 [debug] [ThreadPool]: On create_airmonitor_analytics: COMMIT
+[0m18:14:21.265144 [debug] [ThreadPool]: SQL status: COMMIT in 0.001 seconds
+[0m18:14:21.265584 [debug] [ThreadPool]: On create_airmonitor_analytics: Close
+[0m18:14:21.267813 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_airmonitor_analytics, now list_airmonitor_analytics)
+[0m18:14:21.274905 [debug] [ThreadPool]: Using postgres connection "list_airmonitor_analytics"
+[0m18:14:21.275379 [debug] [ThreadPool]: On list_airmonitor_analytics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "connection_name": "list_airmonitor_analytics"} */
+select
+      'airmonitor' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'airmonitor' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'airmonitor' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'analytics'
+    union all
+    select distinct
+     'airmonitor' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'analytics'
+  
+[0m18:14:21.275852 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m18:14:21.292362 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.016 seconds
+[0m18:14:21.293893 [debug] [ThreadPool]: On list_airmonitor_analytics: ROLLBACK
+[0m18:14:21.294545 [debug] [ThreadPool]: On list_airmonitor_analytics: Close
+[0m18:14:21.299532 [debug] [MainThread]: Using postgres connection "master"
+[0m18:14:21.300163 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m18:14:21.300692 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:14:21.317724 [debug] [MainThread]: SQL status: SELECT 0 in 0.017 seconds
+[0m18:14:21.319451 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6e49296d-f7b3-4356-bd05-fd3d042a174f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f92882a4dd0>]}
+[0m18:14:21.320088 [debug] [MainThread]: On master: ROLLBACK
+[0m18:14:21.320764 [debug] [MainThread]: On master: COMMIT
+[0m18:14:21.321230 [debug] [MainThread]: Using postgres connection "master"
+[0m18:14:21.321781 [debug] [MainThread]: On master: COMMIT
+[0m18:14:21.322621 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m18:14:21.323121 [debug] [MainThread]: On master: Close
+[0m18:14:21.328752 [debug] [Thread-1 (]: Began running node model.air_monitor.stg_readings
+[0m18:14:21.329402 [info ] [Thread-1 (]: 1 of 1 START sql view model analytics.stg_readings ............................. [RUN]
+[0m18:14:21.330126 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_airmonitor_analytics, now model.air_monitor.stg_readings)
+[0m18:14:21.330788 [debug] [Thread-1 (]: Began compiling node model.air_monitor.stg_readings
+[0m18:14:21.340221 [debug] [Thread-1 (]: Writing injected SQL for node "model.air_monitor.stg_readings"
+[0m18:14:21.341974 [debug] [Thread-1 (]: Began executing node model.air_monitor.stg_readings
+[0m18:14:21.410559 [debug] [Thread-1 (]: Writing runtime sql for node "model.air_monitor.stg_readings"
+[0m18:14:21.415534 [debug] [Thread-1 (]: Using postgres connection "model.air_monitor.stg_readings"
+[0m18:14:21.419275 [debug] [Thread-1 (]: On model.air_monitor.stg_readings: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "node_id": "model.air_monitor.stg_readings"} */
+
+  create view "airmonitor"."analytics"."stg_readings__dbt_tmp"
+    
+    
+  as (
+    -- One row per city per reading, with the JSON flattened into typed columns
+select
+    id                                                     as reading_id,
+    city,
+    fetched_at_utc,
+    (payload->'weather'->>'time')::timestamp               as observed_at_utc,
+    (payload->'weather'->>'temperature_2m')::numeric       as temperature_c,
+    (payload->'weather'->>'relative_humidity_2m')::numeric as humidity_pct,
+    (payload->'weather'->>'wind_speed_10m')::numeric       as wind_speed_kmh,
+    (payload->'weather'->>'precipitation')::numeric        as precipitation_mm,
+    round((payload->'air_quality'->>'us_aqi')::numeric)::int as us_aqi,
+    (payload->'air_quality'->>'pm2_5')::numeric            as pm2_5,
+    (payload->'air_quality'->>'pm10')::numeric             as pm10,
+    (payload->'air_quality'->>'nitrogen_dioxide')::numeric as no2,
+    (payload->'air_quality'->>'ozone')::numeric            as ozone,
+    (payload->'air_quality'->>'carbon_monoxide')::numeric  as co
+from "airmonitor"."raw"."readings"
+  );
+[0m18:14:21.420177 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:14:21.435676 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.015 seconds
+[0m18:14:21.447139 [debug] [Thread-1 (]: Using postgres connection "model.air_monitor.stg_readings"
+[0m18:14:21.447708 [debug] [Thread-1 (]: On model.air_monitor.stg_readings: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "node_id": "model.air_monitor.stg_readings"} */
+alter table "airmonitor"."analytics"."stg_readings__dbt_tmp" rename to "stg_readings"
+[0m18:14:21.451069 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m18:14:21.469450 [debug] [Thread-1 (]: On model.air_monitor.stg_readings: COMMIT
+[0m18:14:21.470391 [debug] [Thread-1 (]: Using postgres connection "model.air_monitor.stg_readings"
+[0m18:14:21.471192 [debug] [Thread-1 (]: On model.air_monitor.stg_readings: COMMIT
+[0m18:14:21.472859 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m18:14:21.479210 [debug] [Thread-1 (]: Applying DROP to: "airmonitor"."analytics"."stg_readings__dbt_backup"
+[0m18:14:21.486686 [debug] [Thread-1 (]: Using postgres connection "model.air_monitor.stg_readings"
+[0m18:14:21.487185 [debug] [Thread-1 (]: On model.air_monitor.stg_readings: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "node_id": "model.air_monitor.stg_readings"} */
+drop view if exists "airmonitor"."analytics"."stg_readings__dbt_backup" cascade
+[0m18:14:21.490793 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.003 seconds
+[0m18:14:21.493421 [debug] [Thread-1 (]: On model.air_monitor.stg_readings: Close
+[0m18:14:21.495911 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6e49296d-f7b3-4356-bd05-fd3d042a174f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928d1ad650>]}
+[0m18:14:21.496934 [info ] [Thread-1 (]: 1 of 1 OK created sql view model analytics.stg_readings ........................ [[32mCREATE VIEW[0m in 0.16s]
+[0m18:14:21.497933 [debug] [Thread-1 (]: Finished running node model.air_monitor.stg_readings
+[0m18:14:21.499908 [debug] [MainThread]: On master: COMMIT
+[0m18:14:21.500359 [debug] [MainThread]: Using postgres connection "master"
+[0m18:14:21.500853 [debug] [MainThread]: On master: COMMIT
+[0m18:14:21.501246 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m18:14:21.510442 [debug] [MainThread]: SQL status: COMMIT in 0.009 seconds
+[0m18:14:21.510930 [debug] [MainThread]: On master: Close
+[0m18:14:21.511465 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m18:14:21.511890 [debug] [MainThread]: Connection 'model.air_monitor.stg_readings' was properly closed.
+[0m18:14:21.512324 [info ] [MainThread]: 
+[0m18:14:21.513039 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 0.39 seconds (0.39s).
+[0m18:14:21.514259 [debug] [MainThread]: Command end result
+[0m18:14:21.558627 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/city-air-monitor/dbt/target/manifest.json
+[0m18:14:21.561028 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/city-air-monitor/dbt/target/semantic_manifest.json
+[0m18:14:21.563220 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/city-air-monitor/dbt/target/osi_document.json
+[0m18:14:21.571326 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/city-air-monitor/dbt/target/run_results.json
+[0m18:14:21.571771 [info ] [MainThread]: 
+[0m18:14:21.572348 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m18:14:21.572839 [info ] [MainThread]: 
+[0m18:14:21.573393 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m18:14:21.574557 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 3.3295622, "process_in_blocks": "800", "process_kernel_time": 0.452921, "process_mem_max_rss": "178568", "process_out_blocks": "3336", "process_user_time": 5.841291}
+[0m18:14:21.575183 [debug] [MainThread]: Command `dbt run` succeeded at 18:14:21.575071 after 3.33 seconds
+[0m18:14:21.575635 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928374c550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928376df40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f928856dcd0>]}
+[0m18:14:21.576137 [debug] [MainThread]: Flushing usage events
+[0m18:14:21.666268 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:14:47.043232 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4373de1010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4375dcb390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f437262bd90>]}
+
+
+============================== 18:14:47.046820 | 394c6541-6366-472d-b805-34110d9dd154 ==============================
+[0m18:14:47.046820 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:14:47.047580 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'target_path': 'None', 'cache_selected_only': 'False', 'warn_error': 'None', 'write_json': 'True', 'use_colors': 'True', 'log_format': 'default', 'printer_width': '80', 'hints_enabled': 'True', 'maximum_seed_size_mib': '1', 'quiet': 'False', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'indirect_selection': 'eager', 'profiles_dir': '.', 'invocation_command': 'dbt test --profiles-dir .', 'debug': 'False', 'empty': 'None', 'log_path': '/workspaces/city-air-monitor/dbt/logs', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True'}
+[0m18:14:47.048101 [debug] [MainThread]: Tracking: tracking
+[0m18:14:47.284884 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '394c6541-6366-472d-b805-34110d9dd154', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4372529480>]}
+[0m18:14:47.364612 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '394c6541-6366-472d-b805-34110d9dd154', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f437257b680>]}
+[0m18:14:47.365899 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m18:14:47.506157 [debug] [MainThread]: checksum: 73448bee2f19f367458e4f7c763633ab5b5a879d4115603ad4fa83d460edd6b1, vars: {}, profile: air_monitor, target: dev, version: 1.13.0b1
+[0m18:14:47.663989 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m18:14:47.664512 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m18:14:47.664966 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m18:14:47.671386 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.air_monitor.marts
+[0m18:14:47.676268 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '394c6541-6366-472d-b805-34110d9dd154', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f43705ac550>]}
+[0m18:14:47.850960 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/city-air-monitor/dbt/target/manifest.json
+[0m18:14:47.854359 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/city-air-monitor/dbt/target/semantic_manifest.json
+[0m18:14:47.870274 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/city-air-monitor/dbt/target/osi_document.json
+[0m18:14:47.897015 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '394c6541-6366-472d-b805-34110d9dd154', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f437058d9a0>]}
+[0m18:14:47.897645 [info ] [MainThread]: Found 1 model, 5 data tests, 1 source, 480 macros
+[0m18:14:47.898191 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '394c6541-6366-472d-b805-34110d9dd154', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4372575010>]}
+[0m18:14:47.900554 [info ] [MainThread]: 
+[0m18:14:47.901103 [info ] [MainThread]: Concurrency: 2 threads (target='dev')
+[0m18:14:47.901567 [info ] [MainThread]: 
+[0m18:14:47.902306 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m18:14:47.903609 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airmonitor_analytics'
+[0m18:14:47.947982 [debug] [ThreadPool]: Using postgres connection "list_airmonitor_analytics"
+[0m18:14:47.948595 [debug] [ThreadPool]: On list_airmonitor_analytics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "connection_name": "list_airmonitor_analytics"} */
+select
+      'airmonitor' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'airmonitor' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'airmonitor' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'analytics'
+    union all
+    select distinct
+     'airmonitor' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'analytics'
+  
+[0m18:14:47.949109 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:14:47.962746 [debug] [ThreadPool]: SQL status: SELECT 1 in 0.014 seconds
+[0m18:14:47.964315 [debug] [ThreadPool]: On list_airmonitor_analytics: ROLLBACK
+[0m18:14:47.965029 [debug] [ThreadPool]: On list_airmonitor_analytics: Close
+[0m18:14:47.971530 [debug] [MainThread]: Using postgres connection "master"
+[0m18:14:47.974036 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m18:14:47.974694 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:14:47.986478 [debug] [MainThread]: SQL status: SELECT 1 in 0.012 seconds
+[0m18:14:47.987927 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '394c6541-6366-472d-b805-34110d9dd154', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f436f11a680>]}
+[0m18:14:47.988516 [debug] [MainThread]: On master: ROLLBACK
+[0m18:14:47.989236 [debug] [MainThread]: On master: COMMIT
+[0m18:14:47.989651 [debug] [MainThread]: Using postgres connection "master"
+[0m18:14:47.990094 [debug] [MainThread]: On master: COMMIT
+[0m18:14:47.990909 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m18:14:47.991356 [debug] [MainThread]: On master: Close
+[0m18:14:47.995005 [debug] [Thread-1 (]: Began running node test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342
+[0m18:14:47.995880 [debug] [Thread-2 (]: Began running node test.air_monitor.not_null_stg_readings_city.2adba998e3
+[0m18:14:47.996370 [info ] [Thread-1 (]: 1 of 5 START test accepted_values_stg_readings_city__toronto__new_york__mumbai . [RUN]
+[0m18:14:47.997764 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_airmonitor_analytics, now test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342)
+[0m18:14:47.998273 [debug] [Thread-1 (]: Began compiling node test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342
+[0m18:14:47.996880 [info ] [Thread-2 (]: 2 of 5 START test not_null_stg_readings_city ................................... [RUN]
+[0m18:14:48.009234 [debug] [Thread-2 (]: Acquiring new postgres connection 'test.air_monitor.not_null_stg_readings_city.2adba998e3'
+[0m18:14:48.014832 [debug] [Thread-2 (]: Began compiling node test.air_monitor.not_null_stg_readings_city.2adba998e3
+[0m18:14:48.045275 [debug] [Thread-2 (]: Writing injected SQL for node "test.air_monitor.not_null_stg_readings_city.2adba998e3"
+[0m18:14:48.041268 [debug] [Thread-1 (]: Writing injected SQL for node "test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342"
+[0m18:14:48.046773 [debug] [Thread-1 (]: Began executing node test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342
+[0m18:14:48.052437 [debug] [Thread-2 (]: Began executing node test.air_monitor.not_null_stg_readings_city.2adba998e3
+[0m18:14:48.080017 [debug] [Thread-1 (]: Writing runtime sql for node "test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342"
+[0m18:14:48.085755 [debug] [Thread-2 (]: Writing runtime sql for node "test.air_monitor.not_null_stg_readings_city.2adba998e3"
+[0m18:14:48.086620 [debug] [Thread-2 (]: Using postgres connection "test.air_monitor.not_null_stg_readings_city.2adba998e3"
+[0m18:14:48.087213 [debug] [Thread-2 (]: On test.air_monitor.not_null_stg_readings_city.2adba998e3: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "node_id": "test.air_monitor.not_null_stg_readings_city.2adba998e3"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select city
+from "airmonitor"."analytics"."stg_readings"
+where city is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:14:48.088278 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m18:14:48.087847 [debug] [Thread-1 (]: Using postgres connection "test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342"
+[0m18:14:48.089080 [debug] [Thread-1 (]: On test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "node_id": "test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        city as value_field,
+        count(*) as n_records
+
+    from "airmonitor"."analytics"."stg_readings"
+    group by city
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'toronto','new_york','mumbai'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:14:48.089783 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:14:48.102834 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.013 seconds
+[0m18:14:48.108266 [debug] [Thread-1 (]: On test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342: ROLLBACK
+[0m18:14:48.103345 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.015 seconds
+[0m18:14:48.110454 [debug] [Thread-2 (]: On test.air_monitor.not_null_stg_readings_city.2adba998e3: ROLLBACK
+[0m18:14:48.112272 [debug] [Thread-2 (]: On test.air_monitor.not_null_stg_readings_city.2adba998e3: Close
+[0m18:14:48.111371 [debug] [Thread-1 (]: On test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342: Close
+[0m18:14:48.114313 [info ] [Thread-1 (]: 1 of 5 PASS accepted_values_stg_readings_city__toronto__new_york__mumbai ....... [[32mPASS[0m in 0.12s]
+[0m18:14:48.117321 [debug] [Thread-1 (]: Finished running node test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342
+[0m18:14:48.119292 [debug] [Thread-1 (]: Began running node test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1
+[0m18:14:48.119932 [info ] [Thread-1 (]: 3 of 5 START test not_null_stg_readings_reading_id ............................. [RUN]
+[0m18:14:48.116190 [info ] [Thread-2 (]: 2 of 5 PASS not_null_stg_readings_city ......................................... [[32mPASS[0m in 0.11s]
+[0m18:14:48.121394 [debug] [Thread-2 (]: Finished running node test.air_monitor.not_null_stg_readings_city.2adba998e3
+[0m18:14:48.122059 [debug] [Thread-2 (]: Began running node test.air_monitor.not_null_stg_readings_us_aqi.08925073a1
+[0m18:14:48.120593 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.air_monitor.accepted_values_stg_readings_city__toronto__new_york__mumbai.b12c671342, now test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1)
+[0m18:14:48.123540 [debug] [Thread-1 (]: Began compiling node test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1
+[0m18:14:48.122724 [info ] [Thread-2 (]: 4 of 5 START test not_null_stg_readings_us_aqi ................................. [RUN]
+[0m18:14:48.132832 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.air_monitor.not_null_stg_readings_city.2adba998e3, now test.air_monitor.not_null_stg_readings_us_aqi.08925073a1)
+[0m18:14:48.133324 [debug] [Thread-2 (]: Began compiling node test.air_monitor.not_null_stg_readings_us_aqi.08925073a1
+[0m18:14:48.132104 [debug] [Thread-1 (]: Writing injected SQL for node "test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1"
+[0m18:14:48.139580 [debug] [Thread-2 (]: Writing injected SQL for node "test.air_monitor.not_null_stg_readings_us_aqi.08925073a1"
+[0m18:14:48.140362 [debug] [Thread-1 (]: Began executing node test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1
+[0m18:14:48.142286 [debug] [Thread-1 (]: Writing runtime sql for node "test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1"
+[0m18:14:48.142800 [debug] [Thread-2 (]: Began executing node test.air_monitor.not_null_stg_readings_us_aqi.08925073a1
+[0m18:14:48.145252 [debug] [Thread-2 (]: Writing runtime sql for node "test.air_monitor.not_null_stg_readings_us_aqi.08925073a1"
+[0m18:14:48.143481 [debug] [Thread-1 (]: Using postgres connection "test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1"
+[0m18:14:48.145929 [debug] [Thread-1 (]: On test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "node_id": "test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select reading_id
+from "airmonitor"."analytics"."stg_readings"
+where reading_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:14:48.146414 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:14:48.147009 [debug] [Thread-2 (]: Using postgres connection "test.air_monitor.not_null_stg_readings_us_aqi.08925073a1"
+[0m18:14:48.147744 [debug] [Thread-2 (]: On test.air_monitor.not_null_stg_readings_us_aqi.08925073a1: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "node_id": "test.air_monitor.not_null_stg_readings_us_aqi.08925073a1"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select us_aqi
+from "airmonitor"."analytics"."stg_readings"
+where us_aqi is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:14:48.148688 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m18:14:48.159839 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.013 seconds
+[0m18:14:48.161464 [debug] [Thread-1 (]: On test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1: ROLLBACK
+[0m18:14:48.162362 [debug] [Thread-1 (]: On test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1: Close
+[0m18:14:48.163234 [info ] [Thread-1 (]: 3 of 5 PASS not_null_stg_readings_reading_id ................................... [[32mPASS[0m in 0.04s]
+[0m18:14:48.164360 [debug] [Thread-1 (]: Finished running node test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1
+[0m18:14:48.165097 [debug] [Thread-1 (]: Began running node test.air_monitor.unique_stg_readings_reading_id.5897376f09
+[0m18:14:48.165709 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.017 seconds
+[0m18:14:48.168957 [debug] [Thread-2 (]: On test.air_monitor.not_null_stg_readings_us_aqi.08925073a1: ROLLBACK
+[0m18:14:48.166944 [info ] [Thread-1 (]: 5 of 5 START test unique_stg_readings_reading_id ............................... [RUN]
+[0m18:14:48.169809 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.air_monitor.not_null_stg_readings_reading_id.46ae0f88f1, now test.air_monitor.unique_stg_readings_reading_id.5897376f09)
+[0m18:14:48.170990 [debug] [Thread-1 (]: Began compiling node test.air_monitor.unique_stg_readings_reading_id.5897376f09
+[0m18:14:48.170410 [debug] [Thread-2 (]: On test.air_monitor.not_null_stg_readings_us_aqi.08925073a1: Close
+[0m18:14:48.188076 [debug] [Thread-1 (]: Writing injected SQL for node "test.air_monitor.unique_stg_readings_reading_id.5897376f09"
+[0m18:14:48.184127 [info ] [Thread-2 (]: 4 of 5 PASS not_null_stg_readings_us_aqi ....................................... [[32mPASS[0m in 0.05s]
+[0m18:14:48.189780 [debug] [Thread-2 (]: Finished running node test.air_monitor.not_null_stg_readings_us_aqi.08925073a1
+[0m18:14:48.189084 [debug] [Thread-1 (]: Began executing node test.air_monitor.unique_stg_readings_reading_id.5897376f09
+[0m18:14:48.192199 [debug] [Thread-1 (]: Writing runtime sql for node "test.air_monitor.unique_stg_readings_reading_id.5897376f09"
+[0m18:14:48.193073 [debug] [Thread-1 (]: Using postgres connection "test.air_monitor.unique_stg_readings_reading_id.5897376f09"
+[0m18:14:48.193841 [debug] [Thread-1 (]: On test.air_monitor.unique_stg_readings_reading_id.5897376f09: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "air_monitor", "target_name": "dev", "node_id": "test.air_monitor.unique_stg_readings_reading_id.5897376f09"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    reading_id as unique_field,
+    count(*) as n_records
+
+from "airmonitor"."analytics"."stg_readings"
+where reading_id is not null
+group by reading_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m18:14:48.194560 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m18:14:48.204262 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.010 seconds
+[0m18:14:48.205827 [debug] [Thread-1 (]: On test.air_monitor.unique_stg_readings_reading_id.5897376f09: ROLLBACK
+[0m18:14:48.206514 [debug] [Thread-1 (]: On test.air_monitor.unique_stg_readings_reading_id.5897376f09: Close
+[0m18:14:48.207335 [info ] [Thread-1 (]: 5 of 5 PASS unique_stg_readings_reading_id ..................................... [[32mPASS[0m in 0.04s]
+[0m18:14:48.208255 [debug] [Thread-1 (]: Finished running node test.air_monitor.unique_stg_readings_reading_id.5897376f09
+[0m18:14:48.210294 [debug] [MainThread]: On master: COMMIT
+[0m18:14:48.211848 [debug] [MainThread]: Using postgres connection "master"
+[0m18:14:48.212326 [debug] [MainThread]: On master: COMMIT
+[0m18:14:48.212781 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m18:14:48.222358 [debug] [MainThread]: SQL status: COMMIT in 0.009 seconds
+[0m18:14:48.222935 [debug] [MainThread]: On master: Close
+[0m18:14:48.223950 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m18:14:48.224517 [debug] [MainThread]: Connection 'test.air_monitor.unique_stg_readings_reading_id.5897376f09' was properly closed.
+[0m18:14:48.226114 [debug] [MainThread]: Connection 'test.air_monitor.not_null_stg_readings_us_aqi.08925073a1' was properly closed.
+[0m18:14:48.226744 [info ] [MainThread]: 
+[0m18:14:48.227354 [info ] [MainThread]: Finished running 5 data tests in 0 hours 0 minutes and 0.32 seconds (0.32s).
+[0m18:14:48.230609 [debug] [MainThread]: Command end result
+[0m18:14:48.340786 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/city-air-monitor/dbt/target/manifest.json
+[0m18:14:48.346852 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/city-air-monitor/dbt/target/semantic_manifest.json
+[0m18:14:48.353607 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/city-air-monitor/dbt/target/osi_document.json
+[0m18:14:48.379033 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/city-air-monitor/dbt/target/run_results.json
+[0m18:14:48.380018 [info ] [MainThread]: 
+[0m18:14:48.381066 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m18:14:48.381905 [info ] [MainThread]: 
+[0m18:14:48.382801 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m18:14:48.384600 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 1.4613805, "process_in_blocks": "0", "process_kernel_time": 0.406079, "process_mem_max_rss": "164564", "process_out_blocks": "2368", "process_user_time": 4.159836}
+[0m18:14:48.385914 [debug] [MainThread]: Command `dbt test` succeeded at 18:14:48.385759 after 1.46 seconds
+[0m18:14:48.386996 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4370161190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f436ef2ef10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f436ef2df40>]}
+[0m18:14:48.387845 [debug] [MainThread]: Flushing usage events
+[0m18:14:48.460704 [debug] [MainThread]: An error was encountered while trying to flush usage events
